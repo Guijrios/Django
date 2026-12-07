@@ -3,6 +3,7 @@ from django.urls import path
 from . import views
 
 urlpatterns = [
-    path("", views.index, name="index"),         # ← Esta é a rota que estava faltando!
+    path("", views.index, name="index"),
     path("sobre/", views.sobre, name="sobre"),
+    path("nova/", views.nova_mensagem, name="nova_mensagem"),
 ]
